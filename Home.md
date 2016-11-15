@@ -8,6 +8,7 @@ Program has two basic functions.
 * Validation of the found ASP.Net server-side controls.
 * Determined in any accessibility issues exist at the page level instead of at the control level.
 * A very minor html validation of html headers. I.e. <h1> becomes before <h2>.
-* Display.
-2. Grid display showing all ASP.Net server-side controls found
+
+2. Display.
+* Grid display showing all ASP.Net server-side controls found.
 

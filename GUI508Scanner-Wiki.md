@@ -14,5 +14,6 @@ Program has two basic functions.
 2. Display.
 
 * Grid display showing all ASP.Net server-side controls found.
-[[https://github.com/username/repository/blob/master/img/octocat.png|alt=octocat]]
+
+[[https://github.com/lwconklin/GUI/blob/master/img/octocat.png|alt=octocat]]
 

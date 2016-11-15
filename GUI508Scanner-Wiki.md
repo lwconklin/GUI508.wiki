@@ -7,7 +7,7 @@ Program has two basic functions.
 * Parsing all aspx pages for a predetermined set of ASP.Net server-side controls.
 * Validation of the found ASP.Net server-side controls.
 * Determined in any accessibility issues exist at the page level instead of at the control level.
-* A very minor html validation of html headers. I.e. <textarea><h1></textarea> becomes before <textarea><h2></textarea>.
+* A very minor html validation of html headers. I.e. <pre><code><h1></code></pre> becomes before <textarea><h2></textarea>.
 2. Display.
 * Grid display showing all ASP.Net server-side controls found.
 

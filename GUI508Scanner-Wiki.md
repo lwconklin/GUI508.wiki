@@ -47,6 +47,38 @@ Gui508 is design so it easily be to add new aspx controls. The initial release, 
 * Literal control. Reserves a location on the Web page to display static text and or HTML.
 * Image map. Creates a control that displays an image on a page. When a hot spot region defined within the ImageMap control is clicked, the control either generates a postback to the server or navigates to a specified URL.
 
+### Example of the Process/pipeline of source code to actual html page.
+GUI508Scanner reports that controls on content.aspx page have accessibility issues. Each control is highlighted in light yellow. We can see the ASP.NET ImageButton and is located at line number 93. We now know the source code file and the type of aspx control. Next we can drill down to the actual code. We can see the image button’s actual code. In this case the rule not being followed is that the alternate text has not been included.  However we can see the tool tip text is being used. Now the decision is will tool tip be ok or alternate text still should be used.
+<code>
+<asp:ImageButton ID="btnClear_Survey" 
+runat="server" 
+Text="Clear" 
+Tooltip="Remove the associated Survey from this course"
+OnClick="bttnClearSurvey_Click" 
+ImageUrl="~/Assets/Images/Icons/delete.gif" 
+OnClientClick="return confirm('Are you sure you want to REMOVE the survey?')" 
+/>
+</code>
+
+The next three items show
+### 1. Partial view of an ASPX page.
+<code>
+<asp:ImageButton ID="btnSmFont" runat="Server" CausesValidation="false" BorderWidth="1px"
+ImageUrl="Assets/Images/Icons/sm_font.gif" ImageAlign="absmiddle" CssClass="imgFonts"
+OnClick="btnSmFont_Click"
+/>
+</code>
+### 2. Generated HTML Code.
+<code>
+<input type="image" name="ctl00$btnSmFont" id="ctl00_btnSmFont" class="imgFonts" src="Assets/Images/Icons/sm_font.gif" align="absmiddle" style="border-width:1px;border-style:solid;border: solid 1px #ACA899" />
+</code>
+### 3. Actual rendered HTML page.
+
+[[https://github.com/lwconklin/GUI/blob/master/img/octocat.png|alt=octocat]]
+
+
+
+
 
 
 

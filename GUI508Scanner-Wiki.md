@@ -62,11 +62,11 @@ OnClientClick="return confirm('Are you sure you want to REMOVE the survey?')"
 
 The next three items show
 ### 1. Partial view of an ASPX page.
-<asp:ImageButton ID="btnSmFont" runat="Server" CausesValidation="false" BorderWidth="1px"
-ImageUrl="Assets/Images/Icons/sm_font.gif" ImageAlign="absmiddle" CssClass="imgFonts"
-OnClick="btnSmFont_Click"/>
+> <asp:ImageButton ID="btnSmFont" runat="Server" CausesValidation="false" BorderWidth="1px"
+> ImageUrl="Assets/Images/Icons/sm_font.gif" ImageAlign="absmiddle" CssClass="imgFonts"
+> OnClick="btnSmFont_Click"/>
 ### 2. Generated HTML Code.
-> <input type="image" name="ctl00$btnSmFont" id="ctl00_btnSmFont" class="imgFonts" src="Assets/Images/Icons/sm_font.gif" align="absmiddle" style="border-width:1px;border-style:solid;border: solid 1px #ACA899" />
+> <input type="image" name="ctl00$btnSmFont" id="ctl00_btnSmFont" class="imgFonts" src="Assets/Images/Icons/sm_font.gif" > align="absmiddle" style="border-width:1px;border-style:solid;border: solid 1px #ACA899" />
 ### 3. Actual rendered HTML page.
 
 [[https://github.com/lwconklin/GUI/blob/master/img/octocat.png|alt=octocat]]

@@ -8,3 +8,4 @@ What we hope to cover in this program.
 * Frames titled with text that facilitates frame identification and navigation.
 * All ASPX control causing postback to help identified any pages that might cause the screen to flicker.
 * Make sure aspx control are using indexs so web forms can be completed on-line, to allow people using assistive technology to access the information, field elements, and functionality required for completion and submission of the form, including all directions and cues.
+* When bitmap images are used to identify controls, status indicators, or other programmatic elements, the meaning assigned to those images shall be consistent throughout an application’s performance.

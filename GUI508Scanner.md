@@ -59,14 +59,16 @@ ImageUrl="~/Assets/Images/Icons/delete.gif"
 OnClientClick="return confirm('Are you sure you want to REMOVE the survey?')" /&gt;
 
 
-The next three items show
+The next three items show.
 
 ### 1. Partial view of an ASPX page.
 > &lt;asp:ImageButton ID="btnSmFont" runat="Server" CausesValidation="false" BorderWidth="1px"
 > ImageUrl="Assets/Images/Icons/sm_font.gif" ImageAlign="absmiddle" CssClass="imgFonts"
 > OnClick="btnSmFont_Click"/&gt;
+
 ### 2. Generated HTML Code.
 > &lt;input type="image" name="ctl00$btnSmFont" id="ctl00_btnSmFont" class="imgFonts" src="Assets/Images/Icons/sm_font.gif" > align="absmiddle" style="border-width:1px;border-style:solid;border: solid 1px #ACA899" /&gt;
+
 ### 3. Actual rendered HTML page.
 
 [[https://github.com/lwconklin/GUI/blob/master/img/octocat.png|alt=octocat]]

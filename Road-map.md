@@ -1,6 +1,5 @@
 What we hope to cover in this program.
 * Any aspx control that has assisted element that help in the use of assistive technology to access the information, field elements, and functionality required for completion and submission of a web form.
-
 * A text equivalent for every non-text element shall be provided (e.g., via “alt”, “longdesc”, or in element content).
 * Web pages designed so that all information conveyed with color is also available without color, for example from context or markup.
 * Redundant text links provided for each active region of a server-side image map.

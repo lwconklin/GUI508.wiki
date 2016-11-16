@@ -60,6 +60,7 @@ OnClientClick="return confirm('Are you sure you want to REMOVE the survey?')" /&
 
 
 The next three items show
+
 ### 1. Partial view of an ASPX page.
 > &lt;asp:ImageButton ID="btnSmFont" runat="Server" CausesValidation="false" BorderWidth="1px"
 > ImageUrl="Assets/Images/Icons/sm_font.gif" ImageAlign="absmiddle" CssClass="imgFonts"

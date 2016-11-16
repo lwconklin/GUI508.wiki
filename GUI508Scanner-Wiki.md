@@ -1,4 +1,5 @@
 Welcome to the GUI508Scanner wiki!
+
 This is a C# .NET application windows desktop application.
 
 ## GUI508Scanner
@@ -35,6 +36,16 @@ Meaningful text included showing why control was flag as not being 508 complaint
 
 [[https://github.com/lwconklin/GUI/blob/master/img/octocat.png|alt=octocat]]
 
+The text of the messages are stored in an xml file. The descriptive text can be changed outside of the program using nothing more than notepad.
+
+## ASPX Controls
+Gui508 is design so it easily be to add new aspx controls. The initial release, the following controls have been added.
+
+* Radio button control. The RadioButton server control permits you to intersperse the radio buttons in a group with   other content in the page.
+* Link button control.  LinkButton control is to create a hyperlink-style button on the Web page.
+* Image button control. The ImageButton control is to display an image that responds to mouse clicks.
+* Literal control. Reserves a location on the Web page to display static text and or HTML.
+* Image map. Creates a control that displays an image on a page. When a hot spot region defined within the ImageMap control is clicked, the control either generates a postback to the server or navigates to a specified URL.
 
 
 

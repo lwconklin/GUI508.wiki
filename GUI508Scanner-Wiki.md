@@ -23,9 +23,9 @@ Above picture shows us first page of an application. Rows in light yellow may ha
 
 We see the type of control. In this case we see a mixture of link buttons, images, and image buttons. Because a row is not highlighted does not mean there is not an issue. It could be the control has alternate text for a screen reader but the text is not meaningful. The actual line number of the control, the aspx page name, and where that file is located are all shown. This does a couple of things.
 
-    1. Gives the development manager and developer a quick overall.
-    2. Allows for quick drill downs.
-    3. A drill down display for an individual display ASP.Net server-side controls.
+1. Gives the development manager and developer a quick overall.
+2. Allows for quick drill downs.
+3. A drill down display for an individual display ASP.Net server-side controls.
 
 [[https://github.com/lwconklin/GUI/blob/master/img/octocat.png|alt=octocat]]
 Actual declarative control syntax is available.

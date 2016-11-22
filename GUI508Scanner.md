@@ -16,8 +16,7 @@ Program has two basic functions.
 2. Display.
 
 * Grid display showing all ASP.Net server-side controls found.
-
-[[https://github.com/lwconklin/GUI/blob/master/img/octocat.png|alt=octocat]]
+[[https://github.com/lwconklin/GUI508/GUI508/Documentation/image001.png|alt=octocat]]
 
 Above picture shows us first page of an application. Rows in light yellow may have a 508 issue.
 

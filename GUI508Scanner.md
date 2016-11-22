@@ -14,7 +14,7 @@ Program has two basic functions.
 * A very minor html validation of html headers. I.e. &lt;h1&gt; becomes before &lt;h2&gt;.
 
 2. Display.
-![first page](![abc](https://github.com/lwconklin/GUI508/GUI508/Documentation/image001.png))
+(https://github.com/lwconklin/GUI508/GUI508/Documentation/image001.png)
 
 
 * Grid display showing all ASP.Net server-side controls found.

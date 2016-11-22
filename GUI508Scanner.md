@@ -15,7 +15,8 @@ Program has two basic functions.
 
 2. Display.
 
-![abc](https://github.com/lwconklin/GUI508/GUI508/Documentation/image001.png)
+![](![abc](https://github.com/lwconklin/GUI508/GUI508/Documentation/image001.png))
+
 
 * Grid display showing all ASP.Net server-side controls found.
 

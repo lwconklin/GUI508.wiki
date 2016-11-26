@@ -60,7 +60,7 @@ GUI508Scanner reports that controls on content.aspx page have accessibility issu
  /&gt;
 
 
-The next three items show ASP .Net Control, HTML code generated from ASP .Net control, and rendered HTML page in the browser.
+The next three items show 1. ASP .Net Control, 2. HTML code generated from ASP .Net control, and 3. rendered HTML page in the browser.
 
 ### 1. Partial view of an ASPX page.
 > &lt;  

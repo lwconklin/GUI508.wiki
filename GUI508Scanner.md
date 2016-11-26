@@ -1,26 +1,21 @@
 Welcome to the GUI508Scanner wiki!
 
-This is a C# .NET application windows desktop application.
+This is a C# .NET windows desktop application.
 
 ## GUI508Scanner
 Program has two basic functions.
 
 1. Parsing.
 
-* Where is source code? Finding all aspx pages.
-* Parsing all aspx pages for a predetermined set of ASP.Net server-side controls.
-* Validation of the found ASP.Net server-side controls.
-* Determined in any accessibility issues exist at the page level instead of at the control level.
-* A very minor html validation of html headers. I.e. &lt;h1&gt; becomes before &lt;h2&gt;.
+a. Where is source code? Finding all aspx pages.
+b. Parsing all aspx pages for a predetermined set of ASP.Net server-side controls.
+c. Validation of the found ASP.Net server-side controls.
+d. Determined in any accessibility issues exist at the page level instead of at the control level.
+e. A very minor html validation of html headers. I.e. &lt;h1&gt; becomes before &lt;h2&gt;.
 
 2. Display.
-
+a. Grid display showing all ASP.Net server-side controls found.
 [[https://github.com/lwconklin/GUI508/blob/master/GUI508/Documentation/image001.png|alt=Grid display showing all ASP.Net server-side controls found]]
-
-
-* Grid display showing all ASP.Net server-side controls found.
-
-
 
 Above picture shows us first page of an application. Rows in light yellow may have a 508 issue.
 
@@ -30,14 +25,14 @@ We see the type of control. In this case we see a mixture of link buttons, image
 2. Allows for quick drill downs.
 3. A drill down display for an individual display ASP.Net server-side controls.
 
-[[https://github.com/lwconklin/GUI/blob/master/img/octocat.png|alt=octocat]]
+[[https://github.com/lwconklin/GUI508/blob/master/GUI508/Documentation/image002.png|alt=Individual display of ASP.Net server-side control]]
 Actual declarative control syntax is available.
 
-[[https://github.com/lwconklin/GUI/blob/master/img/octocat.png|alt=octocat]]
+[[https://github.com/lwconklin/GUI508/blob/master/GUI508/Documentation/image003.png|alt=Actual declarative control syntax is available]]
 
-Meaningful text included showing why control was flag as not being 508 complaint.
+Meaningful text included showing why ASP.Net control was flag as not being 508 complaint.
 
-[[https://github.com/lwconklin/GUI/blob/master/img/octocat.png|alt=octocat]]
+[[https://github.com/lwconklin/GUI508/blob/master/GUI508/Documentation/image004.png|alt=Meaningful text showing why ASP.Net control is not 508 complaint]]
 
 The text of the messages are stored in an xml file. The descriptive text can be changed outside of the program using nothing more than notepad.
 
@@ -79,9 +74,9 @@ The next three items show.
 ### 2. Generated HTML Code.
 > &lt;input type="image" name="ctl00$btnSmFont" id="ctl00_btnSmFont" class="imgFonts" src="Assets/Images/Icons/sm_font.gif" > align="absmiddle" style="border-width:1px;border-style:solid;border: solid 1px #ACA899" /&gt;
 
-### 3. Actual rendered HTML page.
+### 3. Partial view of rendered HTML page.
 
-[[https://github.com/lwconklin/GUI/blob/master/img/octocat.png|alt=octocat]]
+[[https://github.com/lwconklin/GUI508/blob/master/GUI508/Documentation/image005.png|alt=Partial view of rendered HTML page]]
 
 
 

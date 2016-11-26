@@ -7,11 +7,12 @@ Program has two basic functions.
 
 1. Parsing.
 
-a. a. Where is source code? Finding all aspx pages.
-b. b. Parsing all aspx pages for a predetermined set of ASP.Net server-side controls.
-c. c. Validation of the found ASP.Net server-side controls.
-d. d. Determined in any accessibility issues exist at the page level instead of at the control level.
-e. e. A very minor html validation of html headers. I.e. &lt;h1&gt; becomes before &lt;h2&gt;.
+a. Where is source code? Finding all aspx pages.  
+b. Parsing all aspx pages for a predetermined set of ASP.Net server-side controls.  
+c. Validation of the found ASP.Net server-side controls.  
+d. Determined in any accessibility issues exist at the page level instead of at the control level.  
+e. A very minor html validation of html headers. I.e. &lt;h1&gt; becomes before &lt;h2&gt;.  
+
 
 2. Display.
 a. Grid display showing all ASP.Net server-side controls found.

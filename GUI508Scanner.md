@@ -7,17 +7,16 @@ Program has two basic functions.
 
 1. Parsing.
 
-a. Where is source code? Finding all aspx pages.  
-b. Parsing all aspx pages for a predetermined set of ASP.Net server-side controls.  
-c. Validation of the found ASP.Net server-side controls.  
-d. Determined in any accessibility issues exist at the page level instead of at the control level.  
-e. A very minor html validation of html headers. I.e. &lt;h1&gt; becomes before &lt;h2&gt;.  
+  a. Where is source code? Finding all aspx pages.  
+  b. Parsing all aspx pages for a predetermined set of ASP.Net server-side controls.  
+  c. Validation of the found ASP.Net server-side controls.  
+  d. Determined in any accessibility issues exist at the page level instead of at the control level.  
+  e. A very minor html validation of html headers. I.e. &lt;h1&gt; becomes before &lt;h2&gt;.  
 
 
 2. Display.
-a. Grid display showing all ASP.Net server-side controls found.
+  a. Grid display showing all ASP.Net server-side controls found.  
 [[https://github.com/lwconklin/GUI508/blob/master/GUI508/Documentation/image001.png|alt=Grid display showing all ASP.Net server-side controls found]]
-
 Above picture shows us first page of an application. Rows in light yellow may have a 508 issue.
 
 We see the type of control. In this case we see a mixture of link buttons, images, and image buttons. Because a row is not highlighted does not mean there is not an issue. It could be the control has alternate text for a screen reader but the text is not meaningful. The actual line number of the control, the aspx page name, and where that file is located are all shown. This does a couple of things.

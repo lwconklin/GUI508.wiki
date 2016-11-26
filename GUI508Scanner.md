@@ -90,7 +90,7 @@ The next three items show.
 
 ### 3. Partial view of rendered HTML page.
 
-[[https://github.com/lwconklin/GUI508/blob/master/GUI508/Documentation/image010.png|alt=Partial view of rendered HTML page]]
+[[https://github.com/lwconklin/GUI508/blob/master/GUI508/Documentation/image008.png|alt=Partial view of rendered HTML page]]
 
 
 

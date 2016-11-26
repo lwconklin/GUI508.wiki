@@ -15,7 +15,7 @@ Program has two basic functions.
 
 2. Display.
 
-[[https://github.com/lwconklin/GUI508/blob/master/GUI508/Documentation/image001.png|alt=octocat]]
+[[https://github.com/lwconklin/GUI508/blob/master/GUI508/Documentation/image001.png|alt=Grid display showing all ASP.Net server-side controls found]]
 
 
 * Grid display showing all ASP.Net server-side controls found.

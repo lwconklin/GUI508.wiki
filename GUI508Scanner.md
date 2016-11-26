@@ -26,10 +26,11 @@ We see the type of control. In this case we see a mixture of link buttons, image
 2. Allows for quick drill downs.
 3. A drill down display for an individual display ASP.Net server-side controls.
 
-[[https://github.com/lwconklin/GUI508/blob/master/GUI508/Documentation/image002.png|alt=Individual display of ASP.Net server-side control]]
+[[https://github.com/lwconklin/GUI508/blob/master/GUI508/Documentation/image003.png|alt=Individual display of ASP.Net server-side control]]  
+
 Actual declarative control syntax is available.
 
-[[https://github.com/lwconklin/GUI508/blob/master/GUI508/Documentation/image003.png|alt=Actual declarative control syntax is available]]
+[[https://github.com/lwconklin/GUI508/blob/master/GUI508/Documentation/image004.png|alt=Actual declarative control syntax is available]]
 
 Meaningful text included showing why ASP.Net control was flag as not being 508 complaint.
 

@@ -14,8 +14,8 @@ Program has two basic functions.
   e. A very minor html validation of html headers. I.e. &lt;h1&gt; becomes before &lt;h2&gt;.  
 
 
-2. Display.
-  a. Grid display showing all ASP.Net server-side controls found.  
+2. Display.  
+a. Grid display showing all ASP.Net server-side controls found.  
   
 [[https://github.com/lwconklin/GUI508/blob/master/GUI508/Documentation/image001.png|alt=Grid display showing all ASP.Net server-side controls found]]
 Above picture shows us first page of an application. Rows in light yellow may have a 508 issue.

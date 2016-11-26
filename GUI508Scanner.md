@@ -64,23 +64,33 @@ OnClientClick="return confirm('Are you sure you want to REMOVE the survey?')"
 The next three items show.
 
 ### 1. Partial view of an ASPX page.
-> &lt;
-> asp:ImageButton ID="btnSmFont" 
-> runat="Server" 
-> CausesValidation="false" 
-> BorderWidth="1px"
-> ImageUrl="Assets/Images/Icons/sm_font.gif" 
-> ImageAlign="absmiddle" 
-> CssClass="imgFonts"
-> OnClick="btnSmFont_Click"
-/&gt;
+> &lt;  
+> asp:ImageButton ID="btnSmFont"  
+> runat="Server"  
+> CausesValidation="false"  
+> BorderWidth="1px"  
+> ImageUrl="Assets/Images/Icons/sm_font.gif"  
+> ImageAlign="absmiddle"  
+> CssClass="imgFonts"  
+> OnClick="btnSmFont_Click"  
+&gt;
 
 ### 2. Generated HTML Code.
-> &lt;input type="image" name="ctl00$btnSmFont" id="ctl00_btnSmFont" class="imgFonts" src="Assets/Images/Icons/sm_font.gif" > align="absmiddle" style="border-width:1px;border-style:solid;border: solid 1px #ACA899" /&gt;
+> &lt;  
+ input type="image"  
+ name="ctl00$btnSmFont"  
+ id="ctl00_btnSmFont"  
+ class="imgFonts"  
+ src="Assets/Images/Icons/sm_font.gif"  
+ align="absmiddle"  
+ style="border-width:1px;  
+ border-style:solid;  
+ border: solid 1px #ACA899"  
+/&gt;
 
 ### 3. Partial view of rendered HTML page.
 
-[[https://github.com/lwconklin/GUI508/blob/master/GUI508/Documentation/image009.png|alt=Partial view of rendered HTML page]]
+[[https://github.com/lwconklin/GUI508/blob/master/GUI508/Documentation/image010.png|alt=Partial view of rendered HTML page]]
 
 
 

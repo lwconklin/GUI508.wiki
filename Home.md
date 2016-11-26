@@ -1,6 +1,6 @@
 ### Why Open Source?
 
-As an Open Source platform, GUI508 is transparent with an open roadmap for future versions, incremental sprint planning,  notes are publicly accessible and community contributions are available for all to use. Web needs to be accessible to all and to do that we need open source projects and community contributors.
+As an Open Source platform, GUI508 is transparent with an open roadmap for future versions. It is my hope the community will help this project to grow and succeed. Web needs to be accessible to all and to do that we need open source projects and community contributors.
 
 ### Downloading
 

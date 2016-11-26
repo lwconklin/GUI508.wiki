@@ -16,6 +16,7 @@ Program has two basic functions.
 
 2. Display.
   a. Grid display showing all ASP.Net server-side controls found.  
+  
 [[https://github.com/lwconklin/GUI508/blob/master/GUI508/Documentation/image001.png|alt=Grid display showing all ASP.Net server-side controls found]]
 Above picture shows us first page of an application. Rows in light yellow may have a 508 issue.
 

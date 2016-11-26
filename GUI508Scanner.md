@@ -34,7 +34,7 @@ Actual declarative control syntax is available.
 
 Meaningful text included showing why ASP.Net control was flag as not being 508 complaint.
 
-[[https://github.com/lwconklin/GUI508/blob/master/GUI508/Documentation/image004.png|alt=Meaningful text showing why ASP.Net control is not 508 complaint]]
+[[https://github.com/lwconklin/GUI508/blob/master/GUI508/Documentation/image006.png|alt=Meaningful text showing why ASP.Net control is not 508 complaint]]
 
 The text of the messages are stored in an xml file. The descriptive text can be changed outside of the program using nothing more than notepad.
 
@@ -78,7 +78,7 @@ The next three items show.
 
 ### 3. Partial view of rendered HTML page.
 
-[[https://github.com/lwconklin/GUI508/blob/master/GUI508/Documentation/image005.png|alt=Partial view of rendered HTML page]]
+[[https://github.com/lwconklin/GUI508/blob/master/GUI508/Documentation/image007.png|alt=Partial view of rendered HTML page]]
 
 
 

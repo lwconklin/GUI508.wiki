@@ -30,7 +30,7 @@ We see the type of control. In this case we see a mixture of link buttons, image
 
 Actual declarative control syntax is available.
 
-[[https://github.com/lwconklin/GUI508/blob/master/GUI508/Documentation/image004.png|alt=Actual declarative control syntax is available]]
+[[https://github.com/lwconklin/GUI508/blob/master/GUI508/Documentation/image005.png|alt=Actual declarative control syntax is available]]
 
 Meaningful text included showing why ASP.Net control was flag as not being 508 complaint.
 

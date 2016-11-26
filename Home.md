@@ -14,6 +14,7 @@ Feel free to send pull requests too, no matter which source repository you choos
 Use Visual Studio 2015. Download from Microsoft's official website: https://www.microsoft.com/net/core
 
 ###Contact us?
+Email aspx508@gmail.com
 
 
 

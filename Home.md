@@ -1,9 +1,10 @@
 
 [![Build status](https://img.shields.io/appveyor/ci/ShareX/sharex.svg?label=Build&maxAge=60)](https://ci.appveyor.com/project/ShareX/sharex)
 [![License](https://img.shields.io/github/license/ShareX/ShareX.svg?label=License&maxAge=86400)](./LICENSE.txt)
-[![Release](https://img.shields.io/github/release/ShareX/ShareX.svg?label=Release&maxAge=60)](https://github.com/ShareX/ShareX/releases/latest)### Why Open Source?
+[![Release](https://img.shields.io/github/release/ShareX/ShareX.svg?label=Release&maxAge=60)](https://github.com/ShareX/ShareX/releases/latest)   
 
-As an Open Source platform, GUI508 is transparent with an open roadmap for future versions. It is my hope the community will help this project to grow and succeed. Web needs to be accessible to all and to do that we need open source projects and community contributors.
+### Why Open Source?
+GUI508 is an Open Source project, GUI508 is transparent with an open roadmap for future versions. It is my hope the community will help this project to grow and succeed. Web needs to be accessible to all and to do that we need open source projects and community contributors.
 
 ### Downloading
 

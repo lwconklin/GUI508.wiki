@@ -34,7 +34,7 @@ Actual declarative control syntax is available.
 
 Meaningful text included showing why ASP.Net control was flag as not being 508 complaint.
 
-[[https://github.com/lwconklin/GUI508/blob/master/GUI508/Documentation/image006.png|alt=Meaningful text showing why ASP.Net control is not 508 complaint]]
+[[https://github.com/lwconklin/GUI508/blob/master/GUI508/Documentation/image007.png|alt=Meaningful text showing why ASP.Net control is not 508 complaint]]
 
 The text of the messages are stored in an xml file. The descriptive text can be changed outside of the program using nothing more than notepad.
 
@@ -50,13 +50,15 @@ Gui508 is design so it easily be to add new aspx controls. The initial release, 
 ### Example of the Process/pipeline of source code to actual html page.
 GUI508Scanner reports that controls on content.aspx page have accessibility issues. Each control is highlighted in light yellow. We can see the ASP.NET ImageButton and is located at line number 93. We now know the source code file and the type of aspx control. Next we can drill down to the actual code. We can see the image button’s actual code. In this case the rule not being followed is that the alternate text has not been included.  However we can see the tool tip text is being used. Now the decision is will tool tip be ok or alternate text still should be used.
 
-&lt;asp:ImageButton ID="btnClear_Survey" 
-runat="server" 
-Text="Clear" 
-Tooltip="Remove the associated Survey from this course"
-OnClick="bttnClearSurvey_Click" 
-ImageUrl="~/Assets/Images/Icons/delete.gif" 
-OnClientClick="return confirm('Are you sure you want to REMOVE the survey?')" /&gt;
+&lt;asp:ImageButton  
+ID="btnClear_Survey"  
+runat="server"  
+Text="Clear"  
+Tooltip="Remove the associated Survey from this course"  
+OnClick="bttnClearSurvey_Click"  
+ImageUrl="~/Assets/Images/Icons/delete.gif"  
+OnClientClick="return confirm('Are you sure you want to REMOVE the survey?')"  
+/&gt;
 
 
 The next three items show.
@@ -78,7 +80,7 @@ The next three items show.
 
 ### 3. Partial view of rendered HTML page.
 
-[[https://github.com/lwconklin/GUI508/blob/master/GUI508/Documentation/image007.png|alt=Partial view of rendered HTML page]]
+[[https://github.com/lwconklin/GUI508/blob/master/GUI508/Documentation/image009.png|alt=Partial view of rendered HTML page]]
 
 
 

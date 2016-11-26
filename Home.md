@@ -10,5 +10,12 @@ The downloadable releases at .....
 Bug reports, feature requests and comments are warmly welcome, please do so via GitHub. 
 Feel free to send pull requests too, no matter which source repository you choose for this purpose.
 
+###How To Build?
+Use Visual Studio 2015. Download from Microsoft's official website: https://www.microsoft.com/net/core
+
+###Contact us?
+
+
+
 
 

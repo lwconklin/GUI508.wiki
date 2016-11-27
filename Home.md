@@ -14,7 +14,8 @@ Feel free to send pull requests too, no matter which source repository you choos
 Use Visual Studio 2013 and up.   
 Download from Microsoft's official website: https://www.microsoft.com/net/core  
 
-Install NuGet Style Cop https://www.nuget.org/packages/StyleCop/  
+Install NuGet Style Cop  
+https://www.nuget.org/packages/StyleCop/  
 
 ###Contact us?
 Email aspx508@gmail.com

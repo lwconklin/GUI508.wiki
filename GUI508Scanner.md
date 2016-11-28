@@ -1,6 +1,6 @@
-# This is a C# .NET windows desktop application.
 
-## GUI508Scanner
+
+# GUI508Scanner 
 Program has two basic functions.
 
 1. Parsing.

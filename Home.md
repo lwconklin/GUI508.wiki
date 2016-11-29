@@ -11,7 +11,7 @@ Bug reports, feature requests and comments are warmly welcome, please do so via 
 Feel free to send pull requests too, no matter which source repository you choose for this purpose.
 
 ###How To Build?
-Use Visual Studio 2013 and up.   
+Use Visual Studio 2012 and up.   
 Download from Microsoft's official website: https://www.microsoft.com/net/core  
 
 Install NuGet Style Cop  
